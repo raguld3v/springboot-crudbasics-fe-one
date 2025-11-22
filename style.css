@@ -1,0 +1,22 @@
+body {
+    font-family: system-ui, Segoe UI;
+    padding: 20px;
+    max-width: 900px
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px
+}
+
+td,
+th {
+    border: 1px solid #ddd;
+    padding: 8px
+}
+
+input {
+    padding: 6px;
+    margin: 4px
+}
